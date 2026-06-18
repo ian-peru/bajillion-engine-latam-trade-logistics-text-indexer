@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-polish-bg: #D3DFFC; /* Elegant light blue Code in Place canvas background */
+  --color-polish-dark: #141414; /* Solid black charcoal outline */
+  --color-polish-panel: #FFFFFF; /* High contrast clean white panel */
+  --color-polish-sidebar: #E9EEFC; /* Elegant cool lavender blue */
+  --color-polish-accent: #3375B8; /* Code in Place Primary Blue */
+  --color-stanford-cardinal: #A03928; /* Stanford Cardinal Red/Brown */
+  --color-stanford-gold: #F5C344; /* Code in Place Gold/Yellow */
+  --color-stanford-blue: #3375B8; /* Code in Place Slate Steel Blue */
+  --color-stanford-soft: #D3DFFC; /* Lavender blue accent */
+}
+
+/* Custom scrollbars for a highly polished app look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 20, 20, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 20, 20, 0.45);
+}
+
+body {
+  background-color: #D3DFFC;
+  color: #141414;
+}

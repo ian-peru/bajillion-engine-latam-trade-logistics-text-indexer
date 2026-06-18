@@ -1,0 +1,6 @@
+{
+  "name": "Bajillion-Engine Latam Trade Logistics Text Indexer",
+  "description": "High-performance local inverted index search engine for Latam port logistics, shipping manifests, and cargo data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
